@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: #000;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.gif-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.gif-caption {
+  width: min(72vmin, 380px);
+  margin-bottom: 0.5rem;
+  text-align: center;
+  color: #ffffff;
+  font-size: clamp(0.875rem, 3.5vmin, 1.125rem);
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  opacity: 0;
+  will-change: opacity;
+}
+.gif-caption.is-visible {
+  animation: caption-fade-in 2.4s ease forwards;
+}
+
+@keyframes caption-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.gif-frame {
+  width: min(72vmin, 380px);
+  aspect-ratio: 3 / 4;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.center-gif {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}/*# sourceMappingURL=style.css.map */
